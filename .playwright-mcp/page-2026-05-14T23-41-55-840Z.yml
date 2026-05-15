@@ -1,0 +1,351 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - link "Home" [ref=e4] [cursor=pointer]:
+      - /url: /
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - heading "SaltyChart" [level=1] [ref=e8]
+    - main [ref=e9]:
+      - link "← Back to Home" [ref=e11] [cursor=pointer]:
+        - /url: /
+      - heading "WINTER 2026" [level=1] [ref=e12]
+      - paragraph [ref=e13]: January–March · 240 days until next season
+      - textbox "Search anime" [ref=e15]:
+        - /placeholder: Search anime...
+      - generic [ref=e16]:
+        - button "View details for Witch Hat Atelier" [ref=e17] [cursor=pointer]:
+          - img "Witch Hat Atelier" [ref=e19]
+          - generic [ref=e20]:
+            - text: Witch Hat Atelier
+            - generic [ref=e21]:
+              - generic [ref=e22]: Adventure
+              - generic [ref=e23]: Drama
+        - button "View details for Eren the Southpaw" [ref=e24] [cursor=pointer]:
+          - img "Eren the Southpaw" [ref=e26]
+          - generic [ref=e27]:
+            - text: Eren the Southpaw
+            - generic [ref=e29]: Drama
+        - 'button "View details for FIST OF THE NORTH STAR: HOKUTO NO KEN" [ref=e30] [cursor=pointer]':
+          - 'img "FIST OF THE NORTH STAR: HOKUTO NO KEN" [ref=e32]'
+          - generic [ref=e33]:
+            - text: "FIST OF THE NORTH STAR: HOKUTO NO KEN"
+            - generic [ref=e34]:
+              - generic [ref=e35]: Action
+              - generic [ref=e36]: Drama
+        - button "View details for I Made Friends with the Second Prettiest Girl in My Class" [ref=e37] [cursor=pointer]:
+          - img "I Made Friends with the Second Prettiest Girl in My Class" [ref=e39]
+          - generic [ref=e40]:
+            - text: I Made Friends with the Second Prettiest Girl in My Class
+            - generic [ref=e41]:
+              - generic [ref=e42]: Comedy
+              - generic [ref=e43]: Romance
+        - button "View details for The Angel Next Door Spoils Me Rotten2" [ref=e44] [cursor=pointer]:
+          - img "The Angel Next Door Spoils Me Rotten2" [ref=e46]
+          - generic [ref=e47]:
+            - text: The Angel Next Door Spoils Me Rotten2
+            - generic [ref=e48]:
+              - generic [ref=e49]: Romance
+              - generic [ref=e50]: Slice of Life
+        - 'button "View details for Ascendance of a Bookworm: Adopted Daughter of an Archduke" [ref=e51] [cursor=pointer]':
+          - 'img "Ascendance of a Bookworm: Adopted Daughter of an Archduke" [ref=e53]'
+          - generic [ref=e54]:
+            - text: "Ascendance of a Bookworm: Adopted Daughter of an Archduke"
+            - generic [ref=e55]:
+              - generic [ref=e56]: Drama
+              - generic [ref=e57]: Fantasy
+        - button "View details for Dorohedoro Season 2" [ref=e58] [cursor=pointer]:
+          - img "Dorohedoro Season 2" [ref=e60]
+          - generic [ref=e61]:
+            - text: Dorohedoro Season 2
+            - generic [ref=e62]:
+              - generic [ref=e63]: Action
+              - generic [ref=e64]: Adventure
+        - 'button "View details for Shin Keroro Gunsou Movie: Fukkatsushite Sokkou Chikyuu Metsubou no Kiki de Arimasu!" [ref=e65] [cursor=pointer]':
+          - 'img "Shin Keroro Gunsou Movie: Fukkatsushite Sokkou Chikyuu Metsubou no Kiki de Arimasu!" [ref=e67]'
+          - generic [ref=e68]:
+            - text: "Shin Keroro Gunsou Movie: Fukkatsushite Sokkou Chikyuu Metsubou no Kiki de Arimasu!"
+            - generic [ref=e69]:
+              - generic [ref=e70]: Comedy
+              - generic [ref=e71]: Sci-Fi
+        - button "View details for A Hundred Scenes of AWAJIMA" [ref=e72] [cursor=pointer]:
+          - img "A Hundred Scenes of AWAJIMA" [ref=e74]
+          - generic [ref=e75]:
+            - text: A Hundred Scenes of AWAJIMA
+            - generic [ref=e76]:
+              - generic [ref=e77]: Drama
+              - generic [ref=e78]: Music
+        - 'button "View details for Kujima: Why Sing, When You Can Warble?" [ref=e79] [cursor=pointer]':
+          - 'img "Kujima: Why Sing, When You Can Warble?" [ref=e81]'
+          - generic [ref=e82]:
+            - text: "Kujima: Why Sing, When You Can Warble?"
+            - generic [ref=e83]:
+              - generic [ref=e84]: Comedy
+              - generic [ref=e85]: Fantasy
+        - button "View details for Ace of the Diamond act II -Second Season-" [ref=e86] [cursor=pointer]:
+          - img "Ace of the Diamond act II -Second Season-" [ref=e88]
+          - generic [ref=e89]:
+            - text: Ace of the Diamond act II -Second Season-
+            - generic [ref=e91]: Sports
+        - 'button "View details for Mahouka Koukou no Rettousei: Yotsuba Keishou-hen" [ref=e92] [cursor=pointer]':
+          - 'img "Mahouka Koukou no Rettousei: Yotsuba Keishou-hen" [ref=e94]'
+          - generic [ref=e95]:
+            - text: "Mahouka Koukou no Rettousei: Yotsuba Keishou-hen"
+            - generic [ref=e96]:
+              - generic [ref=e97]: Action
+              - generic [ref=e98]: Romance
+        - button "View details for Magical Sisters LuluttoLilly" [ref=e99] [cursor=pointer]:
+          - img "Magical Sisters LuluttoLilly" [ref=e101]
+          - generic [ref=e102]:
+            - text: Magical Sisters LuluttoLilly
+            - generic [ref=e104]: Mahou Shoujo
+        - button "View details for Rooster Fighter" [ref=e105] [cursor=pointer]:
+          - img "Rooster Fighter" [ref=e107]
+          - generic [ref=e108]:
+            - text: Rooster Fighter
+            - generic [ref=e109]:
+              - generic [ref=e110]: Action
+              - generic [ref=e111]: Adventure
+        - 'button "View details for Mononoke: Hebigami" [ref=e112] [cursor=pointer]':
+          - 'img "Mononoke: Hebigami" [ref=e114]'
+          - generic [ref=e115]:
+            - text: "Mononoke: Hebigami"
+            - generic [ref=e116]:
+              - generic [ref=e117]: Fantasy
+              - generic [ref=e118]: Horror
+        - button "View details for Petals of Reincarnation" [ref=e119] [cursor=pointer]:
+          - img "Petals of Reincarnation" [ref=e121]
+          - generic [ref=e122]:
+            - text: Petals of Reincarnation
+            - generic [ref=e123]:
+              - generic [ref=e124]: Action
+              - generic [ref=e125]: Supernatural
+        - button "View details for Go For It, Nakamura-kun!!" [ref=e126] [cursor=pointer]:
+          - img "Go For It, Nakamura-kun!!" [ref=e128]
+          - generic [ref=e129]:
+            - text: Go For It, Nakamura-kun!!
+            - generic [ref=e130]:
+              - generic [ref=e131]: Comedy
+              - generic [ref=e132]: Romance
+        - 'button "View details for Classroom of the Elite 4th Season: Second Year, First Semester" [ref=e133] [cursor=pointer]':
+          - 'img "Classroom of the Elite 4th Season: Second Year, First Semester" [ref=e135]'
+          - generic [ref=e136]:
+            - text: "Classroom of the Elite 4th Season: Second Year, First Semester"
+            - generic [ref=e137]:
+              - generic [ref=e138]: Drama
+              - generic [ref=e139]: Psychological
+        - button "View details for Kirio Fan Club" [ref=e140] [cursor=pointer]:
+          - img "Kirio Fan Club" [ref=e142]
+          - generic [ref=e143]:
+            - text: Kirio Fan Club
+            - generic [ref=e144]:
+              - generic [ref=e145]: Comedy
+              - generic [ref=e146]: Romance
+        - button "View details for That Time I Got Reincarnated as a Slime Season 4" [ref=e147] [cursor=pointer]:
+          - img "That Time I Got Reincarnated as a Slime Season 4" [ref=e149]
+          - generic [ref=e150]:
+            - text: That Time I Got Reincarnated as a Slime Season 4
+            - generic [ref=e151]:
+              - generic [ref=e152]: Action
+              - generic [ref=e153]: Adventure
+        - 'button "View details for Wistoria: Wand and Sword Season 2" [ref=e154] [cursor=pointer]':
+          - 'img "Wistoria: Wand and Sword Season 2" [ref=e156]'
+          - generic [ref=e157]:
+            - text: "Wistoria: Wand and Sword Season 2"
+            - generic [ref=e158]:
+              - generic [ref=e159]: Action
+              - generic [ref=e160]: Adventure
+        - button "View details for The Warrior Princess and the Barbaric King" [ref=e161] [cursor=pointer]:
+          - img "The Warrior Princess and the Barbaric King" [ref=e163]
+          - generic [ref=e164]:
+            - text: The Warrior Princess and the Barbaric King
+            - generic [ref=e165]:
+              - generic [ref=e166]: Comedy
+              - generic [ref=e167]: Fantasy
+        - 'button "View details for Mission: Yozakura Family Season 2" [ref=e168] [cursor=pointer]':
+          - 'img "Mission: Yozakura Family Season 2" [ref=e170]'
+          - generic [ref=e171]:
+            - text: "Mission: Yozakura Family Season 2"
+            - generic [ref=e172]:
+              - generic [ref=e173]: Action
+              - generic [ref=e174]: Comedy
+        - button "View details for RILAKKUMA" [ref=e175] [cursor=pointer]:
+          - img "RILAKKUMA" [ref=e177]
+          - generic [ref=e178]:
+            - text: RILAKKUMA
+            - generic [ref=e179]:
+              - generic [ref=e180]: Fantasy
+              - generic [ref=e181]: Slice of Life
+        - button "View details for Welcome to Demon School! Iruma-kun Season 4" [ref=e182] [cursor=pointer]:
+          - img "Welcome to Demon School! Iruma-kun Season 4" [ref=e184]
+          - generic [ref=e185]:
+            - text: Welcome to Demon School! Iruma-kun Season 4
+            - generic [ref=e186]:
+              - generic [ref=e187]: Comedy
+              - generic [ref=e188]: Fantasy
+        - button "View details for Yowayowa Sensei" [ref=e189] [cursor=pointer]:
+          - img "Yowayowa Sensei" [ref=e191]
+          - generic [ref=e192]:
+            - text: Yowayowa Sensei
+            - generic [ref=e193]:
+              - generic [ref=e194]: Comedy
+              - generic [ref=e195]: Ecchi
+        - button "View details for The Ramparts of Ice" [ref=e196] [cursor=pointer]:
+          - img "The Ramparts of Ice" [ref=e198]
+          - generic [ref=e199]:
+            - text: The Ramparts of Ice
+            - generic [ref=e200]:
+              - generic [ref=e201]: Comedy
+              - generic [ref=e202]: Romance
+        - button "View details for Even a Replica Can Fall in Love" [ref=e203] [cursor=pointer]:
+          - img "Even a Replica Can Fall in Love" [ref=e205]
+          - generic [ref=e206]:
+            - text: Even a Replica Can Fall in Love
+            - generic [ref=e207]:
+              - generic [ref=e208]: Drama
+              - generic [ref=e209]: Romance
+        - button "View details for Botan Kamiina Fully Blossoms When Drunk" [ref=e210] [cursor=pointer]:
+          - img "Botan Kamiina Fully Blossoms When Drunk" [ref=e212]
+          - generic [ref=e213]:
+            - text: Botan Kamiina Fully Blossoms When Drunk
+            - generic [ref=e214]:
+              - generic [ref=e215]: Comedy
+              - generic [ref=e216]: Romance
+        - button "View details for Saishuu Gakushou Hibike! Euphonium - Zenpen" [ref=e217] [cursor=pointer]:
+          - img "Saishuu Gakushou Hibike! Euphonium - Zenpen" [ref=e219]
+          - generic [ref=e220]:
+            - text: Saishuu Gakushou Hibike! Euphonium - Zenpen
+            - generic [ref=e221]:
+              - generic [ref=e222]: Drama
+              - generic [ref=e223]: Music
+        - button "View details for Re:ZERO -Starting Life in Another World- Season 4" [ref=e224] [cursor=pointer]:
+          - img "Re:ZERO -Starting Life in Another World- Season 4" [ref=e226]
+          - generic [ref=e227]:
+            - text: Re:ZERO -Starting Life in Another World- Season 4
+            - generic [ref=e228]:
+              - generic [ref=e229]: Action
+              - generic [ref=e230]: Adventure
+        - button "View details for The Klutzy Class Monitor and the Girl with the Short Skirt" [ref=e231] [cursor=pointer]:
+          - img "The Klutzy Class Monitor and the Girl with the Short Skirt" [ref=e233]
+          - generic [ref=e234]:
+            - text: The Klutzy Class Monitor and the Girl with the Short Skirt
+            - generic [ref=e235]:
+              - generic [ref=e236]: Comedy
+              - generic [ref=e237]: Romance
+        - 'button "View details for Agents of the Four Seasons: Dance of Spring" [ref=e238] [cursor=pointer]':
+          - 'img "Agents of the Four Seasons: Dance of Spring" [ref=e240]'
+          - generic [ref=e241]:
+            - text: "Agents of the Four Seasons: Dance of Spring"
+            - generic [ref=e242]:
+              - generic [ref=e243]: Drama
+              - generic [ref=e244]: Fantasy
+        - 'button "View details for Entotsu-machi no Poupelle: Yakusoku no Tokei-dai" [ref=e245] [cursor=pointer]':
+          - 'img "Entotsu-machi no Poupelle: Yakusoku no Tokei-dai" [ref=e247]'
+          - generic [ref=e248]:
+            - text: "Entotsu-machi no Poupelle: Yakusoku no Tokei-dai"
+            - generic [ref=e250]: Fantasy
+        - button "View details for Mistress Kanan is Devilishly Easy" [ref=e251] [cursor=pointer]:
+          - img "Mistress Kanan is Devilishly Easy" [ref=e253]
+          - generic [ref=e254]:
+            - text: Mistress Kanan is Devilishly Easy
+            - generic [ref=e255]:
+              - generic [ref=e256]: Comedy
+              - generic [ref=e257]: Ecchi
+        - button "View details for An Observation Log of My Fiancée Who Calls Herself a Villainess" [ref=e258] [cursor=pointer]:
+          - img "An Observation Log of My Fiancée Who Calls Herself a Villainess" [ref=e260]
+          - generic [ref=e261]:
+            - text: An Observation Log of My Fiancée Who Calls Herself a Villainess
+            - generic [ref=e262]:
+              - generic [ref=e263]: Comedy
+              - generic [ref=e264]: Fantasy
+        - 'button "View details for Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party" [ref=e265] [cursor=pointer]':
+          - 'img "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party" [ref=e267]'
+          - generic [ref=e268]:
+            - text: "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party"
+            - generic [ref=e269]:
+              - generic [ref=e270]: Music
+              - generic [ref=e271]: Slice of Life
+        - button "View details for The Beginning After the End Season 2" [ref=e272] [cursor=pointer]:
+          - img "The Beginning After the End Season 2" [ref=e274]
+          - generic [ref=e275]:
+            - text: The Beginning After the End Season 2
+            - generic [ref=e276]:
+              - generic [ref=e277]: Action
+              - generic [ref=e278]: Adventure
+        - button "View details for I Want to End this Love Game" [ref=e279] [cursor=pointer]:
+          - img "I Want to End this Love Game" [ref=e281]
+          - generic [ref=e282]:
+            - text: I Want to End this Love Game
+            - generic [ref=e283]:
+              - generic [ref=e284]: Comedy
+              - generic [ref=e285]: Romance
+        - 'button "View details for The Most Heretical Last Boss Queen: From Villainess to Savior Season 2" [ref=e286] [cursor=pointer]':
+          - 'img "The Most Heretical Last Boss Queen: From Villainess to Savior Season 2" [ref=e288]'
+          - generic [ref=e289]:
+            - text: "The Most Heretical Last Boss Queen: From Villainess to Savior Season 2"
+            - generic [ref=e290]:
+              - generic [ref=e291]: Comedy
+              - generic [ref=e292]: Fantasy
+        - button "View details for Haibara's Teenage New Game+" [ref=e293] [cursor=pointer]:
+          - img "Haibara's Teenage New Game+" [ref=e295]
+          - generic [ref=e296]:
+            - text: Haibara's Teenage New Game+
+            - generic [ref=e297]:
+              - generic [ref=e298]: Romance
+              - generic [ref=e299]: Slice of Life
+        - button "View details for Daemons of the Shadow Realm" [ref=e300] [cursor=pointer]:
+          - img "Daemons of the Shadow Realm" [ref=e302]
+          - generic [ref=e303]:
+            - text: Daemons of the Shadow Realm
+            - generic [ref=e304]:
+              - generic [ref=e305]: Action
+              - generic [ref=e306]: Adventure
+        - button "View details for Ichijyoma Mankitsu Gurashi!" [ref=e307] [cursor=pointer]:
+          - img "Ichijyoma Mankitsu Gurashi!" [ref=e309]
+          - generic [ref=e310]:
+            - text: Ichijyoma Mankitsu Gurashi!
+            - generic [ref=e311]:
+              - generic [ref=e312]: Comedy
+              - generic [ref=e313]: Ecchi
+        - button "View details for MAO" [ref=e314] [cursor=pointer]:
+          - img "MAO" [ref=e316]
+          - generic [ref=e317]:
+            - text: MAO
+            - generic [ref=e318]:
+              - generic [ref=e319]: Drama
+              - generic [ref=e320]: Mystery
+        - button "View details for Kusunoki's Garden of Gods" [ref=e321] [cursor=pointer]:
+          - img "Kusunoki's Garden of Gods" [ref=e323]
+          - generic [ref=e324]:
+            - text: Kusunoki's Garden of Gods
+            - generic [ref=e325]:
+              - generic [ref=e326]: Comedy
+              - generic [ref=e327]: Fantasy
+        - button "View details for SNOWBALL EARTH" [ref=e328] [cursor=pointer]:
+          - img "SNOWBALL EARTH" [ref=e330]
+          - generic [ref=e331]:
+            - text: SNOWBALL EARTH
+            - generic [ref=e332]:
+              - generic [ref=e333]: Action
+              - generic [ref=e334]: Mecha
+        - button "View details for I Want You To Show Me Your Panties With a Disgusted Face Returns" [ref=e335] [cursor=pointer]:
+          - img "I Want You To Show Me Your Panties With a Disgusted Face Returns" [ref=e337]
+          - generic [ref=e338]:
+            - text: I Want You To Show Me Your Panties With a Disgusted Face Returns
+            - generic [ref=e340]: Ecchi
+        - button "View details for Akane-banashi" [ref=e341] [cursor=pointer]:
+          - img "Akane-banashi" [ref=e343]
+          - generic [ref=e344]:
+            - text: Akane-banashi
+            - generic [ref=e346]: Drama
+        - button "View details for The Classroom of the Black Cat and a Witch" [ref=e347] [cursor=pointer]:
+          - img "The Classroom of the Black Cat and a Witch" [ref=e349]
+          - generic [ref=e350]:
+            - text: The Classroom of the Black Cat and a Witch
+            - generic [ref=e352]: Fantasy
+        - button "View details for LIAR GAME" [ref=e353] [cursor=pointer]:
+          - img "LIAR GAME" [ref=e355]
+          - generic [ref=e356]:
+            - text: LIAR GAME
+            - generic [ref=e357]:
+              - generic [ref=e358]: Drama
+              - generic [ref=e359]: Psychological

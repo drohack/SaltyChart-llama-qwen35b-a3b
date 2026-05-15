@@ -1,0 +1,23 @@
+[      31ms] [ERROR] ReferenceError: Link is not defined
+    at Gh (http://localhost:3000/assets/index-zvSWXgxI.js:67:16701)
+    at Uo (http://localhost:3000/assets/index-zvSWXgxI.js:38:16959)
+    at Rc (http://localhost:3000/assets/index-zvSWXgxI.js:40:43746)
+    at Pc (http://localhost:3000/assets/index-zvSWXgxI.js:40:39544)
+    at pp (http://localhost:3000/assets/index-zvSWXgxI.js:40:39475)
+    at pl (http://localhost:3000/assets/index-zvSWXgxI.js:40:39332)
+    at eo (http://localhost:3000/assets/index-zvSWXgxI.js:40:35745)
+    at Cc (http://localhost:3000/assets/index-zvSWXgxI.js:40:34701)
+    at E (http://localhost:3000/assets/index-zvSWXgxI.js:25:1561)
+    at MessagePort.kt (http://localhost:3000/assets/index-zvSWXgxI.js:25:1928) @ http://localhost:3000/assets/index-zvSWXgxI.js:39
+[      34ms] ReferenceError: Link is not defined
+    at Gh (http://localhost:3000/assets/index-zvSWXgxI.js:67:16701)
+    at Uo (http://localhost:3000/assets/index-zvSWXgxI.js:38:16959)
+    at Rc (http://localhost:3000/assets/index-zvSWXgxI.js:40:43746)
+    at Pc (http://localhost:3000/assets/index-zvSWXgxI.js:40:39544)
+    at pp (http://localhost:3000/assets/index-zvSWXgxI.js:40:39475)
+    at pl (http://localhost:3000/assets/index-zvSWXgxI.js:40:39332)
+    at eo (http://localhost:3000/assets/index-zvSWXgxI.js:40:35745)
+    at Cc (http://localhost:3000/assets/index-zvSWXgxI.js:40:34701)
+    at E (http://localhost:3000/assets/index-zvSWXgxI.js:25:1561)
+    at MessagePort.kt (http://localhost:3000/assets/index-zvSWXgxI.js:25:1928)
+[      40ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/favicon.ico:0

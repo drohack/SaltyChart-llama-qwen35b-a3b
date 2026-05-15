@@ -1,0 +1,25 @@
+{
+  "claudeCode.disableLoginPrompt": true,
+  "claudeCode.environmentVariables": [
+    {
+      "name": "ANTHROPIC_API_KEY",
+      "value": "freecc"
+    },
+    {
+      "name": "ANTHROPIC_AUTH_TOKEN",
+      "value": "freecc"
+    },
+    {
+      "name": "ANTHROPIC_BASE_URL",
+      "value": "http://localhost:8083"
+    },
+    {
+      "name": "USERPROFILE",
+      "value": "C:\\path\to\\.claude_local_llm"
+    },
+    {
+      "name": "HOME",
+      "value": "C:\\path\to\\.claude_local_llm"
+    }
+  ]
+}
