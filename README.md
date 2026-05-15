@@ -60,6 +60,12 @@ Open http://localhost:3000
 
 ---
 
+## Reproducing This Setup (what you need to change)
+
+1. **`.vscode/settings.json`** — update `USERPROFILE` and `HOME` to point to your own isolated Claude Code home directory (e.g. `C:\your\path\.claude_local_llm`). This isolates Claude Code from your main account.
+2. **llama-server** — set up via [llama-cpp-local](https://github.com/drohack/llama-cpp-local). Run `.\run_server.ps1` before starting Claude Code.
+3. **Proxy stack** — set up via [clawgate-nvidia-nim-proxy](https://github.com/drohack/clawgate-nvidia-nim-proxy). Run `python launch.py start . --local` to start clawgate + rate_proxy and open VS Code.
+
 ## AI Development Setup
 
 This project is being built using Claude Code running against a **local LLM** (no Anthropic account or API credits).
